@@ -1,0 +1,11 @@
+corpus/
+models/
+pipeline_output/
+*.parquet
+*.csv
+*.eml
+*.gguf
+*.json
+__pycache__/
+*.pyc
+.env
